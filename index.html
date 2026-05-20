@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ht">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fanm Plus</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#120018;
+color:white;
+}
+
+/* LOGIN */
+.login{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+background:linear-gradient(135deg,#1a0026,#120018);
+}
+
+h1{
+color:#ff4fd8;
+font-size:32px;
+margin-bottom:10px;
+}
+
+input{
+padding:12px;
+width:80%;
+max-width:300px;
+border-radius:10px;
+border:none;
+outline:none;
+margin:10px 0;
+text-align:center;
+}
+
+button{
+padding:12px 20px;
+border:none;
+border-radius:10px;
+background:#ff4fd8;
+color:white;
+font-weight:bold;
+cursor:pointer;
+}
+
+/* DASHBOARD */
+.dashboard{
+display:none;
+padding:20px;
+}
+
+header{
+text-align:center;
+padding:20px;
+border-bottom:1px solid #ff4fd8;
+}
+
+header h2{
+color:#ff4fd8;
+}
+
+/* GRID */
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:15px;
+margin-top:20px;
+}
+
+.card{
+background:#1b0028;
+padding:15px;
+border-radius:12px;
+border:1px solid #2a003f;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+border-color:#ff4fd8;
+}
+
+.card h3{
+color:#ff4fd8;
+font-size:16px;
+margin-bottom:8px;
+display:flex;
+gap:8px;
+align-items:center;
+}
+
+.card p{
+font-size:13px;
+color:#d8c2e8;
+}
+
+a{
+display:block;
+margin-top:10px;
+padding:10px;
+text-align:center;
+background:#ff4fd8;
+color:white;
+border-radius:8px;
+text-decoration:none;
+font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- LOGIN -->
+<div class="login" id="loginBox">
+<h1>🌸 Fanm Plus</h1>
+<p>Antre non ou pou kontinye</p>
+
+<input type="text" id="name" placeholder="Non ou...">
+<button onclick="go()">Antre</button>
+</div>
+
+<!-- DASHBOARD -->
+<div class="dashboard" id="dash">
+
+<header>
+<h2 id="welcome">Byenveni</h2>
+<p>Tout sa fanm bezwen nan yon sèl kote</p>
+</header>
+
+<div class="grid">
+
+<!-- SANTE -->
+<div class="card">
+<h3><i class="fa-solid fa-heart"></i> Sante</h3>
+<p>Konsèy pou kò, règ, ak byennèt fanm.</p>
+<a href="https://www.who.int" target="_blank">Ouvri</a>
+</div>
+
+<!-- BOTE -->
+<div class="card">
+<h3><i class="fa-solid fa-wand-magic-sparkles"></i> Bote</h3>
+<p>Swen cheve, po, ak ti trik natirèl.</p>
+<a href="https://www.youtube.com/results?search_query=beauty+tips" target="_blank">Ouvri</a>
+</div>
+
+<!-- LAJAN -->
+<div class="card">
+<h3><i class="fa-solid fa-money-bill"></i> Lajan</h3>
+<p>Ide biznis pou fanm ak travay sou entènèt.</p>
+<a href="https://www.youtube.com/results?search_query=business+ideas+haiti" target="_blank">Ouvri</a>
+</div>
+
+<!-- RELASYON -->
+<div class="card">
+<h3><i class="fa-solid fa-heart-circle-check"></i> Relasyon</h3>
+<p>Konsèy pou lanmou ak konfyans nan tèt ou.</p>
+<a href="https://www.youtube.com/results?search_query=relationship+advice" target="_blank">Ouvri</a>
+</div>
+
+<!-- ZOUTI -->
+<div class="card">
+<h3><i class="fa-solid fa-toolbox"></i> Zouti GRATIS</h3>
+<p>Canva, CV, AI, ak lòt zouti itil.</p>
+<a href="https://www.canva.com" target="_blank">Ouvri Canva</a>
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function go(){
+let name = document.getElementById("name").value;
+
+if(name === ""){
+alert("Ekri non ou dabò");
+return;
+}
+
+document.getElementById("loginBox").style.display="none";
+document.getElementById("dash").style.display="block";
+
+document.getElementById("welcome").innerHTML =
+"Byenveni, " + name + " 🌸";
+}
+
+</script>
+
+</body>
+</html>
